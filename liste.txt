@@ -1,6 +1,6 @@
 YOS1
 version 17
-lanceur 1 7f2f39c939e05d972893f7358f0e960bed9da4da0833bee1c36e61273928541f
+lanceur 1 4beb9a292b37c3b41db6939a826e20764eddc53d0189c29706660315a6fcf57f
 nouvelle Comptes joueurs avec ID
 nouvelle Launcher et mises à jour automatiques
 paquet p/17_00.bin
